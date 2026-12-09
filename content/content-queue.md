@@ -19,30 +19,30 @@ Already published (launch, 2026-07-29):
 - [x] multi-camera-podcast-recording-scaled-angles-explained (2026-11-20)
 - [x] four-guest-limit-bigger-panel-workarounds (2026-11-25)
 - [x] bloom-meeting-vs-riverside-fm-feature-comparison (2026-11-27)
+- [x] bloom-meeting-vs-zencastr-feature-comparison (2026-12-09)
 
 ## Queue
 
-1. Bloom Meeting vs Zencastr: full feature comparison (refresh quarterly with current pricing)
-2. Bloom Meeting vs SquadCast: full feature comparison (refresh quarterly with current pricing)
-3. Bloom Meeting vs StreamYard: when you need a live studio vs a recording studio
-4. Bloom Meeting vs Descript: recording vs editing, and why you might need neither alone
-5. Bloom Meeting vs Restream: multistreaming reach vs recording quality
-6. A lawyer's guide to recording remote depositions and client calls at broadcast quality
-7. How real estate agents are using remote video to close more listings
-8. Podcast recording software for churches on a volunteer media budget
-9. How financial advisors can record client reviews without the compliance headache
-10. Recording a guest lecture series: a university media team's guide to remote recording
-11. Why marketing agencies are dropping per-seat recording subscriptions
-12. HR teams: how to record a town hall employees can actually hear clearly
-13. What "100% local processing" means for privacy-conscious recording (and why it matters for journalists)
-14. The true cost of a podcast recording stack: what add-ons subscription tools don't include
-15. How to prep a first-time podcast guest who's never used a browser-based recorder
-16. Building an evergreen course library from live coaching calls
-17. A recruiter's guide to recording candidate spotlight interviews
-18. Book tour podcast strategy: recording a dozen interviews without a dozen months of subscription
-19. Fitness coaches: turning client check-in calls into short-form content automatically
-20. Consultants: recording client workshops without adding another monthly line item
-21. What changed in Bloom Meeting 2.0: Dynamic Edit and Go Live, explained
-22. Setting up your first Bloom Meeting: a 5-minute host walkthrough
-23. Why we built the relay server to do as little as possible (and why that's a feature)
-24. From raw take to published episode: the full Bloom Meeting workflow, start to finish
+1. Bloom Meeting vs SquadCast: full feature comparison (refresh quarterly with current pricing)
+2. Bloom Meeting vs StreamYard: when you need a live studio vs a recording studio
+3. Bloom Meeting vs Descript: recording vs editing, and why you might need neither alone
+4. Bloom Meeting vs Restream: multistreaming reach vs recording quality
+5. A lawyer's guide to recording remote depositions and client calls at broadcast quality
+6. How real estate agents are using remote video to close more listings
+7. Podcast recording software for churches on a volunteer media budget
+8. How financial advisors can record client reviews without the compliance headache
+9. Recording a guest lecture series: a university media team's guide to remote recording
+10. Why marketing agencies are dropping per-seat recording subscriptions
+11. HR teams: how to record a town hall employees can actually hear clearly
+12. What "100% local processing" means for privacy-conscious recording (and why it matters for journalists)
+13. The true cost of a podcast recording stack: what add-ons subscription tools don't include
+14. How to prep a first-time podcast guest who's never used a browser-based recorder
+15. Building an evergreen course library from live coaching calls
+16. A recruiter's guide to recording candidate spotlight interviews
+17. Book tour podcast strategy: recording a dozen interviews without a dozen months of subscription
+18. Fitness coaches: turning client check-in calls into short-form content automatically
+19. Consultants: recording client workshops without adding another monthly line item
+20. What changed in Bloom Meeting 2.0: Dynamic Edit and Go Live, explained
+21. Setting up your first Bloom Meeting: a 5-minute host walkthrough
+22. Why we built the relay server to do as little as possible (and why that's a feature)
+23. From raw take to published episode: the full Bloom Meeting workflow, start to finish
