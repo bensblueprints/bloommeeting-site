@@ -23,26 +23,26 @@ Already published (launch, 2026-07-29):
 - [x] bloom-meeting-vs-squadcast-feature-comparison (2026-12-11)
 - [x] bloom-meeting-vs-streamyard-live-studio-vs-recording-studio (2026-12-14)
 - [x] bloom-meeting-vs-descript-recording-vs-editing (2026-12-16)
+- [x] bloom-meeting-vs-restream-multistreaming-vs-recording-quality (2026-12-18)
 
 ## Queue
 
-1. Bloom Meeting vs Restream: multistreaming reach vs recording quality
-2. A lawyer's guide to recording remote depositions and client calls at broadcast quality
-3. How real estate agents are using remote video to close more listings
-4. Podcast recording software for churches on a volunteer media budget
-5. How financial advisors can record client reviews without the compliance headache
-6. Recording a guest lecture series: a university media team's guide to remote recording
-7. Why marketing agencies are dropping per-seat recording subscriptions
-8. HR teams: how to record a town hall employees can actually hear clearly
-9. What "100% local processing" means for privacy-conscious recording (and why it matters for journalists)
-10. The true cost of a podcast recording stack: what add-ons subscription tools don't include
-11. How to prep a first-time podcast guest who's never used a browser-based recorder
-12. Building an evergreen course library from live coaching calls
-13. A recruiter's guide to recording candidate spotlight interviews
-14. Book tour podcast strategy: recording a dozen interviews without a dozen months of subscription
-15. Fitness coaches: turning client check-in calls into short-form content automatically
-16. Consultants: recording client workshops without adding another monthly line item
-17. What changed in Bloom Meeting 2.0: Dynamic Edit and Go Live, explained
-18. Setting up your first Bloom Meeting: a 5-minute host walkthrough
-19. Why we built the relay server to do as little as possible (and why that's a feature)
-20. From raw take to published episode: the full Bloom Meeting workflow, start to finish
+1. A lawyer's guide to recording remote depositions and client calls at broadcast quality
+2. How real estate agents are using remote video to close more listings
+3. Podcast recording software for churches on a volunteer media budget
+4. How financial advisors can record client reviews without the compliance headache
+5. Recording a guest lecture series: a university media team's guide to remote recording
+6. Why marketing agencies are dropping per-seat recording subscriptions
+7. HR teams: how to record a town hall employees can actually hear clearly
+8. What "100% local processing" means for privacy-conscious recording (and why it matters for journalists)
+9. The true cost of a podcast recording stack: what add-ons subscription tools don't include
+10. How to prep a first-time podcast guest who's never used a browser-based recorder
+11. Building an evergreen course library from live coaching calls
+12. A recruiter's guide to recording candidate spotlight interviews
+13. Book tour podcast strategy: recording a dozen interviews without a dozen months of subscription
+14. Fitness coaches: turning client check-in calls into short-form content automatically
+15. Consultants: recording client workshops without adding another monthly line item
+16. What changed in Bloom Meeting 2.0: Dynamic Edit and Go Live, explained
+17. Setting up your first Bloom Meeting: a 5-minute host walkthrough
+18. Why we built the relay server to do as little as possible (and why that's a feature)
+19. From raw take to published episode: the full Bloom Meeting workflow, start to finish
